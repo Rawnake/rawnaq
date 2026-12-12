@@ -1,0 +1,76 @@
+ * {
+  box-sizing: border-box;
+}
+
+body {
+  direction: rtl;
+  text-align: center;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #dceeff, #ffe0f0, #e9ddff);
+  background-attachment: fixed;
+  padding: 30px 15px;
+  margin: 0;
+  color: #65517f;
+}
+
+h1 {
+  color: #9560d8;
+  font-size: 38px;
+  font-weight: bold;
+}
+
+h2 {
+  color: #9661c9;
+  font-size: 25px;
+  margin: 25px 0;
+}
+
+h3 {
+  color: #c16da9;
+  font-size: 21px;
+}
+
+p {
+  color: #648ac0;
+  font-size: 19px;
+  line-height: 1.8;
+}
+
+button {
+  background: linear-gradient(135deg, #edacd3, #b99be9);
+  color: white;
+  border: 2px solid white;
+  border-radius: 25px;
+  padding: 15px 23px;
+  margin: 7px;
+  font-size: 17px;
+  font-weight: bold;
+  box-shadow: 0 5px 12px #bda5d455;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:active {
+  transform: scale(0.94);
+}
+
+button:hover {
+  box-shadow: 0 7px 16px #a98acb77;
+}
+
+#streams,
+#subjects,
+#lesson,
+#content {
+  background: #ffffffc9;
+  border: 2px solid white;
+  border-radius: 28px;
+  padding: 20px 12px;
+  margin: 22px auto;
+  max-width: 600px;
+  box-shadow: 0 8px 25px #a98acb30;
+}
+
+[hidden] {
+  display: none !important;
+}
