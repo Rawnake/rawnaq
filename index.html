@@ -1,0 +1,122 @@
+<link rel="stylesheet" href="style.css">
+<h1>رونق 💜 RAWNAQ</h1>
+<p>طريقك نحو النجاح يبدأ من هنا</p>
+
+<button onclick="document.getElementById('streams').hidden=false; this.hidden=true">
+ابدأ رحلتك 🚀
+</button>
+
+<div id="streams" hidden>
+  <h2>🎓 اختر شعبة البكالوريا</h2>
+  <button onclick="
+document.getElementById('streams').hidden=true;
+document.getElementById('subjects').hidden=false;
+">
+🧬 علوم تجريبية
+</button>
+  <button>رياضيات</button>
+  <button>تقني رياضي</button>
+  <button>تسيير واقتصاد</button>
+  <button>آداب وفلسفة</button>
+  <button>لغات أجنبية</button>
+</div>
+<div id="subjects" hidden>
+  <h2 id="subjectTitle">مواد الشعبة</h2>
+
+<button onclick="
+document.getElementById('subjects').hidden=true;
+document.getElementById('lesson').hidden=false;
+document.getElementById('lessonTitle').textContent='علوم الطبيعة والحياة';
+">
+🧬 علوم الطبيعة والحياة
+</button>
+<button onclick="
+document.getElementById('subjects').hidden=true;
+document.getElementById('lesson').hidden=false;
+document.getElementById('lessonTitle').textContent='الرياضيات';
+">
+📐 الرياضيات
+</button>
+
+<button onclick="
+document.getElementById('subjects').hidden=true;
+document.getElementById('lesson').hidden=false;
+document.getElementById('lessonTitle').textContent='الفيزياء';
+">
+⚡ الفيزياء
+</button>
+<button onclick="
+document.getElementById('subjects').hidden=true;
+document.getElementById('lesson').hidden=false;
+document.getElementById('lessonTitle').textContent='اللغة العربية';
+">
+📚 اللغة العربية
+</button>
+
+<button onclick="
+document.getElementById('subjects').hidden=true;
+document.getElementById('lesson').hidden=false;
+document.getElementById('lessonTitle').textContent='الفلسفة';
+">
+💭 الفلسفة
+</button>
+  <button onclick="
+document.getElementById('subjects').hidden=true;
+document.getElementById('streams').hidden=false;
+">
+⬅️ الرجوع إلى الشعب
+</button>
+</div>
+ 
+<div id="lesson" hidden>
+
+  <h2 id="lessonTitle"></h2>
+  <h3>💜 ماذا تريد أن تراجع؟</h3>
+
+  <button onclick="
+  document.getElementById('lesson').hidden=true;
+  document.getElementById('content').hidden=false;
+  document.getElementById('contentTitle').textContent='📖 الدروس';
+  document.getElementById('contentText').textContent='قريباً نضيفو الدروس هنا 💜';
+  ">📖 الدروس</button>
+
+  <button onclick="
+  document.getElementById('lesson').hidden=true;
+  document.getElementById('content').hidden=false;
+  document.getElementById('contentTitle').textContent='📝 الملخصات';
+  document.getElementById('contentText').innerHTML =
+document.getElementById('lessonTitle').textContent === 'الرياضيات'
+? '<a href=&quot;https://drive.google.com/file/d/1f8zJeZXMaRPn9zebMMrSqYIe0ubotgWj/view&quot; target=&quot;_blank&quot;>📄 ملخص الدوال العددية</a>'
+: 'قريباً نضيفو الملخصات هنا 💜';
+  ">📝 الملخصات</button>
+
+  <button onclick="
+  document.getElementById('lesson').hidden=true;
+  document.getElementById('content').hidden=false;
+  document.getElementById('contentTitle').textContent='✍️ التمارين المصححة';
+  document.getElementById('contentText').textContent='قريباً نضيفو التمارين هنا 💜';
+  ">✍️ التمارين المصححة</button>
+
+  <button onclick="
+  document.getElementById('lesson').hidden=true;
+  document.getElementById('content').hidden=false;
+  document.getElementById('contentTitle').textContent='🎓 مواضيع البكالوريا';
+  document.getElementById('contentText').textContent='قريباً نضيفو المواضيع هنا 💜';
+  ">🎓 مواضيع البكالوريا</button>
+
+  <button onclick="
+  document.getElementById('lesson').hidden=true;
+  document.getElementById('subjects').hidden=false;
+  ">⬅️ الرجوع إلى المواد</button>
+
+</div>
+
+<div id="content" hidden>
+  <h2 id="contentTitle"></h2>
+  <p id="contentText"></p>
+
+  <button onclick="
+  document.getElementById('content').hidden=true;
+  document.getElementById('lesson').hidden=false;
+  ">⬅️ الرجوع</button>
+</div>
